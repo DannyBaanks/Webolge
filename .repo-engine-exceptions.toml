@@ -15,9 +15,10 @@
 
 [exceptions]
 documented_local_evidence = [
-  ".repo-engine-exceptions.toml:c:/development/isyco",
-  ".repo-engine-exceptions.toml:c:/users/progr",
-  ".repo-engine-exceptions.toml:c:\\\\users\\\\progr",
-  "verify/gen_py_demo.mjs:c:\\\\users\\\\progr",
-  "verify/verify_py_demo.mjs:c:/development/isyco",
-  "verify/verify_py_demo.mjs:c:/users/progr",]
+  '.repo-engine-exceptions.toml:c:/development/isyco',
+  '.repo-engine-exceptions.toml:c:/users/progr',
+  '.repo-engine-exceptions.toml:c:\\\\users\\\\progr',
+  '.repo-engine-exceptions.toml:c:\\users\\progr',
+  'verify/gen_py_demo.mjs:c:\\users\\progr',
+  'verify/verify_py_demo.mjs:c:/development/isyco',
+  'verify/verify_py_demo.mjs:c:/users/progr',]
